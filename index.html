@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardio AI Institute - Comprehensive Brochure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-deep: #0A2463;
+            --primary-mid: #1E3A8A;
+            --accent-teal: #06B6D4;
+            --accent-coral: #FB7185;
+            --accent-gold: #FBBF24;
+            --accent-purple: #8B5CF6;
+            --accent-green: #10B981;
+            --neutral-dark: #1F2937;
+            --neutral-light: #F9FAFB;
+            --neutral-mid: #6B7280;
+            --white: #FFFFFF;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--neutral-dark);
+            background: white;
+        }
+        
+        .brochure-container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: white;
+        }
+        
+        /* Cover Page */
+        .cover-page {
+            min-height: 11in;
+            background: linear-gradient(135deg, var(--primary-deep), var(--primary-mid), var(--accent-teal));
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 3rem 2rem;
+            page-break-after: always;
+        }
+        
+        .cover-logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+        
+        .cover-subtitle {
+            font-size: 1.8rem;
+            color: var(--accent-teal);
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+        
+        .cover-mission {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+        }
+        
+        .cover-description {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            opacity: 0.95;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin: 3rem 0;
+            width: 100%;
+            max-width: 900px;
+        }
+        
+        .stat-box {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 2rem 1rem;
+            border-radius: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .stat-number {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 0.95rem;
+            opacity: 0.95;
+        }
+        
+        .cover-contact {
+            margin-top: 3rem;
+            font-size: 1rem;
+        }
+        
+        .cover-contact strong {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Content Pages */
+        .content-page {
+            padding: 3rem 2.5rem;
+            min-height: 11in;
+            page-break-after: always;
+        }
+        
+        .page-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 2.5rem;
+            color: var(--primary-deep);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 4px solid var(--accent-teal);
+        }
+        
+        .section-heading {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.8rem;
+            color: var(--primary-deep);
+            margin: 2rem 0 1rem;
+        }
+        
+        .subsection-heading {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 1.4rem;
+            color: var(--accent-teal);
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .paragraph {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .bullet-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .bullet-list li {
+            padding-left: 2rem;
+            margin-bottom: 0.75rem;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .bullet-list li::before {
+            content: "•";
+            color: var(--accent-teal);
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0.5rem;
+            font-weight: 700;
+        }
+        
+        .program-card {
+            background: var(--neutral-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent-teal);
+        }
+        
+        .program-card strong {
+            color: var(--primary-deep);
+            font-size: 1.1rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(90deg, rgba(6, 182, 212, 0.1), transparent);
+            padding: 1.5rem;
+            border-left: 4px solid var(--accent-teal);
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .value-card {
+            background: var(--neutral-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border-top: 3px solid var(--accent-teal);
+        }
+        
+        .value-card h4 {
+            color: var(--primary-deep);
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-table {
+            width: 100%;
+            margin: 2rem 0;
+            border-collapse: collapse;
+        }
+        
+        .contact-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--neutral-light);
+        }
+        
+        .contact-table td:first-child {
+            font-weight: 700;
+            color: var(--accent-teal);
+            width: 150px;
+        }
+        
+        /* Back Cover */
+        .back-cover {
+            min-height: 11in;
+            background: linear-gradient(135deg, var(--primary-deep), var(--accent-teal));
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+        
+        .back-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .back-subtitle {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .back-cta {
+            font-size: 1.2rem;
+            font-weight: 600;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+        }
+        
+        .final-stats-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+        
+        .copyright {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Print Styles */
+        @media print {
+            .content-page, .cover-page, .back-cover {
+                page-break-after: always;
+            }
+            
+            @page {
+                size: letter;
+                margin: 0.5in;
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cover-logo {
+                font-size: 2.5rem;
+            }
+            
+            .cover-subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="brochure-container">
+        
+        <!-- COVER PAGE -->
+        <div class="cover-page">
+            <div class="cover-logo">CARDIO AI INSTITUTE</div>
+            <div class="cover-subtitle">Leading Global Innovation in<br>Cardiovascular AI Medicine</div>
+            
+            <div class="cover-mission">Non-Profit Public Education Organization</div>
+            
+            <div class="cover-description">
+                Dedicated to providing excellent education, research & tech innovation, and executive 
+                training of healthcare executives in AI applications in cardiovascular medicine.
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Targeted Healthcare Leaders Training</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Targeted Research Publications</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Targeted Global Partners</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Targeted AI Solutions Deployed</div>
+                </div>
+            </div>
+            
+            <div class="cover-contact">
+                <strong>Contact Us</strong>
+                📧 support@cardioailive.com | 📞 +1 (614) 967-8728<br>
+                🌐 www.cardioaiinstitute.com
+            </div>
+        </div>
+        
+        <!-- ABOUT US PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">About Cardio AI Institute</h1>
+            
+            <p class="paragraph">
+                The Cardio AI Institute stands at the forefront of revolutionizing cardiovascular medicine 
+                through artificial intelligence. As a non-profit public education organization, we bridge 
+                the gap between cutting-edge AI technology and clinical cardiovascular care, empowering 
+                healthcare professionals worldwide.
+            </p>
+            
+            <h2 class="section-heading">Our Mission</h2>
+            
+            <p class="paragraph">
+                To advance the fields of Artificial Intelligence, Computer Science, Data Science, and Medical 
+                Engineering to transform cardiovascular care and improve patient outcomes globally through:
+            </p>
+            
+            <ul class="bullet-list">
+                <li><strong>Excellent Education:</strong> Comprehensive programs from undergraduate to executive training</li>
+                <li><strong>Pioneering Research:</strong> Advancing AI applications in cardiovascular diagnostics and treatment</li>
+                <li><strong>Technology Innovation:</strong> Developing and deploying AI-powered clinical solutions</li>
+                <li><strong>Global Collaboration:</strong> Building partnerships with leading institutions worldwide</li>
+            </ul>
+            
+            <h2 class="section-heading">Our Vision</h2>
+            
+            <div class="highlight-box">
+                <p class="paragraph">
+                    A world where artificial intelligence and cardiovascular medicine converge seamlessly to deliver 
+                    precision care, improve patient outcomes, and empower healthcare professionals with advanced tools 
+                    and knowledge. We envision becoming the global leader in cardiovascular AI education, research, and 
+                    innovation.
+                </p>
+            </div>
+            
+            <h2 class="section-heading">Our Values</h2>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <h4>Excellence</h4>
+                    <p>Pursuing the highest standards in education, research, and patient care</p>
+                </div>
+                <div class="value-card">
+                    <h4>Innovation</h4>
+                    <p>Pushing boundaries and exploring new frontiers in cardiovascular AI</p>
+                </div>
+                <div class="value-card">
+                    <h4>Collaboration</h4>
+                    <p>Building partnerships across disciplines and institutions</p>
+                </div>
+                <div class="value-card">
+                    <h4>Integrity</h4>
+                    <p>Maintaining ethical practices and transparency in all our work</p>
+                </div>
+                <div class="value-card">
+                    <h4>Impact</h4>
+                    <p>Focusing on solutions that improve patient lives and healthcare delivery</p>
+                </div>
+                <div class="value-card">
+                    <h4>Accessibility</h4>
+                    <p>Making cardiovascular AI education available to healthcare professionals globally</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- EXCELLENT EDUCATION PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Excellent Education</h1>
+            
+            <p class="paragraph">
+                Comprehensive educational programs designed to equip healthcare professionals with cutting-edge 
+                knowledge in AI applications for cardiovascular medicine, combining theoretical foundations with 
+                practical implementation strategies.
+            </p>
+            
+            <h2 class="section-heading">Undergraduate Degree Programs</h2>
+            
+            <div class="program-card">
+                <strong>Bachelor of Science in Artificial Intelligence</strong>
+                <p>
+                    4-year comprehensive program with healthcare AI specialization, capstone projects with clinical 
+                    partners, and research opportunities in cardiovascular AI.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Bachelor of Science in Data Science</strong>
+                <p>
+                    Rigorous program focused on healthcare analytics, statistical modeling, big data technologies, 
+                    and cardiovascular health data analysis.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Bachelor of Science in Computer Science</strong>
+                <p>
+                    Traditional computer science with modern healthcare technology integration, medical informatics, 
+                    and health IT systems.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Bachelor of Science in Nursing (BSN)</strong>
+                <p>
+                    Comprehensive nursing program with AI-enhanced clinical simulation training, cardiovascular 
+                    nursing specialization, and NCLEX-RN preparation.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Pre-Med Education</strong>
+                <p>
+                    Pre-medical track with integrated AI and technology foundations, MCAT preparation, medical school 
+                    advising, and research experience in cardiovascular AI labs.
+                </p>
+            </div>
+            
+            <h2 class="section-heading">Graduate Programs</h2>
+            
+            <div class="program-card">
+                <strong>Master's in AI Application in Cardiovascular Medicine</strong>
+                <p>
+                    Advanced 2-year full-time or 3-year part-time program integrating AI, machine learning, and 
+                    cardiovascular medicine. Includes thesis research, clinical rotations in AI-enabled cardiac 
+                    centers, and industry partnerships.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Advanced Education in Cardiovascular Medicine Care Continuum</strong>
+                <p>
+                    18-month advanced certificate covering the full spectrum of cardiovascular care from prevention 
+                    through intervention to chronic disease management, with AI integration throughout.
+                </p>
+            </div>
+        </div>
+        
+        <!-- CAILP PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Cardio AI Leadership Program (CAILP)</h1>
+            
+            <p class="paragraph">
+                The flagship executive training program designed specifically for healthcare executives, 
+                administrators, and clinical leaders who want to drive AI transformation in their organizations.
+            </p>
+            
+            <h2 class="section-heading">Program Highlights</h2>
+            
+            <ul class="bullet-list">
+                <li><strong>Duration:</strong> 12-week intensive program with flexible scheduling</li>
+                <li><strong>Format:</strong> Hybrid - combining online learning, in-person workshops, and hands-on labs</li>
+                <li><strong>Curriculum:</strong> AI fundamentals, cardiovascular applications, implementation strategies</li>
+                <li><strong>Faculty:</strong> World-renowned cardiologists, AI researchers, and industry experts</li>
+                <li><strong>Networking:</strong> Global community of healthcare leaders and innovators</li>
+                <li><strong>Capstone:</strong> Real-world AI implementation project for your organization</li>
+            </ul>
+            
+            <h2 class="section-heading">Who Should Attend</h2>
+            
+            <ul class="bullet-list">
+                <li>Hospital CEOs and C-suite executives</li>
+                <li>Clinical department heads and medical directors</li>
+                <li>Chief Medical Information Officers (CMIOs)</li>
+                <li>Healthcare IT leaders and innovation directors</li>
+                <li>Cardiology practice administrators</li>
+                <li>Health system strategy and transformation leaders</li>
+            </ul>
+            
+            <h2 class="section-heading">Program Benefits</h2>
+            
+            <div class="highlight-box">
+                <ul class="bullet-list">
+                    <li><strong>Strategic Vision:</strong> Develop organizational AI strategy for cardiovascular services</li>
+                    <li><strong>Technical Fluency:</strong> Understand AI capabilities and limitations</li>
+                    <li><strong>Implementation Skills:</strong> Lead successful AI adoption initiatives</li>
+                    <li><strong>ROI Optimization:</strong> Maximize value from AI investments</li>
+                    <li><strong>Global Network:</strong> Connect with 500+ targeted healthcare leaders worldwide</li>
+                    <li><strong>Certificate:</strong> Industry-recognized CAILP completion certificate</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- RESEARCH & DEVELOPMENT PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Research & Development</h1>
+            
+            <p class="paragraph">
+                Pioneering research initiatives advancing AI applications in cardiovascular diagnostics, predictive 
+                analytics, digital twins, and precision medicine to improve patient outcomes and healthcare delivery.
+            </p>
+            
+            <h2 class="section-heading">Research Focus Areas</h2>
+            
+            <h3 class="subsection-heading">AI-Powered Cardiac Imaging</h3>
+            <p class="paragraph">
+                Advanced deep learning algorithms for automated interpretation of echocardiography, cardiac MRI, 
+                CT angiography, and nuclear imaging with superhuman accuracy and efficiency.
+            </p>
+            
+            <h3 class="subsection-heading">Predictive Analytics & Risk Stratification</h3>
+            <p class="paragraph">
+                Machine learning models predicting heart failure, sudden cardiac death, complications, and adverse 
+                events to enable proactive interventions and personalized treatment planning.
+            </p>
+            
+            <h3 class="subsection-heading">Wearables & IoMT Integration</h3>
+            <p class="paragraph">
+                AI-enabled continuous cardiac monitoring through 100,000+ targeted device integrations, real-time arrhythmia 
+                detection, and personalized health insights delivered 24/7.
+            </p>
+            
+            <h3 class="subsection-heading">Digital Twins & Precision Medicine</h3>
+            <p class="paragraph">
+                Virtual patient models simulating cardiovascular responses to treatments, enabling personalized 
+                therapy optimization and outcomes prediction before intervention.
+            </p>
+            
+            <h2 class="section-heading">Research Impact</h2>
+            
+            <div class="highlight-box">
+                <ul class="bullet-list">
+                    <li><strong>50+ targeted peer-reviewed publications</strong> in leading medical and AI journals</li>
+                    <li><strong>15+ targeted active clinical trials</strong> validating AI algorithms in real-world settings</li>
+                    <li><strong>30+ targeted institutional collaborations</strong> with top medical centers worldwide</li>
+                    <li><strong>10+ targeted FDA submissions</strong> for AI-powered diagnostic and therapeutic tools</li>
+                    <li><strong>100,000+ targeted patient datasets</strong> supporting algorithm development and validation</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- TECHNOLOGY INNOVATION PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Technology Innovation</h1>
+            
+            <p class="paragraph">
+                Development and deployment of innovative AI-powered solutions transforming cardiovascular care 
+                delivery through advanced algorithms, integrated platforms, and intelligent clinical systems.
+            </p>
+            
+            <h2 class="section-heading">Deployed Solutions</h2>
+            
+            <div class="program-card">
+                <strong>AI Cardiac Imaging Platform</strong>
+                <p>
+                    Automated analysis of cardiac images with instant diagnostic reports, quality assessment, 
+                    quantitative measurements, and predictive insights integrated into clinical workflows.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Cardiovascular Risk Engine</strong>
+                <p>
+                    Real-time risk stratification for acute coronary syndrome, heart failure decompensation, 
+                    and arrhythmias using multi-modal data integration and continuous learning.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Remote Patient Monitoring Suite</strong>
+                <p>
+                    Comprehensive platform integrating wearables, home devices, and patient-reported outcomes 
+                    with AI-powered alerts and personalized care recommendations.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Clinical Decision Support System</strong>
+                <p>
+                    Evidence-based treatment recommendations, medication optimization, and procedure planning 
+                    assistance powered by continuously updated AI models and clinical guidelines.
+                </p>
+            </div>
+            
+            <div class="program-card">
+                <strong>Digital Twin Simulator</strong>
+                <p>
+                    Patient-specific cardiovascular models for therapy simulation, outcomes prediction, and 
+                    personalized treatment planning before actual intervention.
+                </p>
+            </div>
+            
+            <h2 class="section-heading">Technology Partners</h2>
+            
+            <ul class="bullet-list">
+                <li>Leading EHR vendors (Epic, Cerner, Meditech)</li>
+                <li>Major medical device manufacturers</li>
+                <li>Cloud computing providers (AWS, Google Cloud, Azure)</li>
+                <li>Wearable technology companies (Apple, Fitbit, Garmin)</li>
+                <li>Healthcare AI startups and scale-ups</li>
+            </ul>
+        </div>
+        
+        <!-- WHY CHOOSE US PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Why Choose Cardio AI Institute</h1>
+            
+            <h2 class="section-heading">World-Class Faculty & Expertise</h2>
+            <p class="paragraph">
+                Learn from renowned cardiologists, AI researchers, data scientists, and medical engineers who 
+                are actively advancing the field through research, publications, and clinical implementation.
+            </p>
+            
+            <h2 class="section-heading">Global Network & Partnerships</h2>
+            <p class="paragraph">
+                Join 30+ targeted global partner institutions and 500+ targeted healthcare leaders in a worldwide community 
+                sharing best practices, collaborating on research, and driving innovation.
+            </p>
+            
+            <h2 class="section-heading">Targeted & Practical Programs</h2>
+            <p class="paragraph">
+                All education and research is specifically designed for cardiovascular applications, ensuring 
+                immediate relevance and practical applicability to clinical practice and healthcare delivery.
+            </p>
+            
+            <h2 class="section-heading">Hands-On Experience</h2>
+            <p class="paragraph">
+                Work with real AI tools, datasets, and platforms used in cardiovascular healthcare settings, 
+                including 100,000+ targeted device integrations and deployed clinical solutions serving thousands of patients daily.
+            </p>
+            
+            <h2 class="section-heading">Industry Recognition</h2>
+            <p class="paragraph">
+                Earn certificates and degrees recognized by employers, peers, and regulatory bodies, 
+                demonstrating your expertise in the rapidly evolving field of cardiovascular AI.
+            </p>
+            
+            <h2 class="section-heading">Continuous Innovation</h2>
+            <p class="paragraph">
+                Stay at the cutting edge with access to latest research, emerging technologies, and evolving 
+                best practices through our ongoing education and professional development programs.
+            </p>
+        </div>
+        
+        <!-- GET INVOLVED PAGE -->
+        <div class="content-page">
+            <h1 class="page-title">Get Involved with Cardio AI Institute</h1>
+            
+            <h2 class="section-heading">For Students & Learners</h2>
+            <ul class="bullet-list">
+                <li>Apply to our undergraduate or graduate degree programs</li>
+                <li>Enroll in certificate courses and continuing education</li>
+                <li>Join as a research assistant or intern</li>
+                <li>Participate in workshops, webinars, and conferences</li>
+            </ul>
+            
+            <h2 class="section-heading">For Healthcare Executives</h2>
+            <ul class="bullet-list">
+                <li>Apply to the CAILP executive training program</li>
+                <li>Schedule a consultation on AI strategy for your organization</li>
+                <li>Partner with us for pilot implementations and validations</li>
+                <li>Access our advisory services and expert guidance</li>
+            </ul>
+            
+            <h2 class="section-heading">For Institutions & Organizations</h2>
+            <ul class="bullet-list">
+                <li>Become an institutional partner or research collaborator</li>
+                <li>License our AI solutions for your clinical environment</li>
+                <li>Co-develop specialized educational programs</li>
+                <li>Sponsor research initiatives and student scholarships</li>
+            </ul>
+            
+            <h2 class="section-heading">For Researchers & Faculty</h2>
+            <ul class="bullet-list">
+                <li>Collaborate on research projects and publications</li>
+                <li>Access our datasets and computational resources</li>
+                <li>Join as visiting faculty or adjunct professor</li>
+                <li>Present at our symposiums and academic events</li>
+            </ul>
+            
+            <h2 class="section-heading">Contact Information</h2>
+            
+            <table class="contact-table">
+                <tr>
+                    <td>📧 Email</td>
+                    <td>support@cardioailive.com</td>
+                </tr>
+                <tr>
+                    <td>📞 Phone</td>
+                    <td>+1 (614) 967-8728</td>
+                </tr>
+                <tr>
+                    <td>🌐 Website</td>
+                    <td>www.cardioaiinstitute.com</td>
+                </tr>
+                <tr>
+                    <td>📍 Address</td>
+                    <td>Cardio AI Institute<br>Columbus, Ohio, United States</td>
+                </tr>
+            </table>
+            
+            <h2 class="section-heading">Online Resources</h2>
+            <ul class="bullet-list">
+                <li><strong>Program Information:</strong> https://excellent-education.vercel.app/</li>
+                <li><strong>CAILP Details:</strong> https://cardioai-leadership-program-overvie.vercel.app/</li>
+                <li><strong>Research Portal:</strong> https://research-innovation.vercel.app/</li>
+                <li><strong>Technology Showcase:</strong> https://tech-innovation-psi.vercel.app/</li>
+                <li><strong>Schedule Consultation:</strong> https://calendly.com/tonywell-cardioailive/business-executives</li>
+            </ul>
+        </div>
+        
+        <!-- BACK COVER -->
+        <div class="back-cover">
+            <div class="back-title">CARDIO AI INSTITUTE</div>
+            <div class="back-subtitle">Transforming Cardiovascular Care Through Artificial Intelligence</div>
+            
+            <div class="back-cta">
+                Join the global movement of healthcare leaders, researchers, and innovators 
+                leveraging AI to save lives and improve patient outcomes worldwide.
+            </div>
+            
+            <div class="final-stats-title">By The Numbers</div>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Targeted Healthcare<br>Leaders Trained</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Targeted Research<br>Publications</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Targeted Global<br>Partners</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Targeted AI Solutions<br>Deployed</div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                © 2026 Cardio AI Global Institute. All rights reserved.<br>
+                Non-Profit Public Education Organization
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
